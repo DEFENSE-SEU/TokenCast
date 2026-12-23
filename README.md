@@ -1,3 +1,17 @@
+> [!WARNING]
+> **Important Notice:**
+>
+> We acknowledge serious problems in the TokenCast. We have organized a team comprising members other than the first author to conduct a thorough audit of the code, data, and experimental results. We take responsibility for the failures in verification and oversight that allowed these problems to appear in the paper.
+>
+> Token-consumption prediction functionality has already been integrated into an agent system we are developing internally. However, this integration should not be taken as validation of the paper’s experimental claims or the reliability of this repository.
+>
+> **Until the audit is completed and a formal statement is published, we advise against using this repository’s code or relying on its reported experimental results.**
+>
+> We will publish the audit findings and any necessary corrections here. We sincerely apologize for these problems and for the inconvenience and loss of trust they have caused.
+
+---
+
+
 <div align="center">
 
 # TokenCast: Forecasting Token Consumption During LLM Agent Execution
